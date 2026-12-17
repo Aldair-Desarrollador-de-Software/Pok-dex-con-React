@@ -1,5 +1,7 @@
 # Pokédex Nacional
 
+**[Ver demo en vivo](https://aldair-desarrollador-de-software.github.io/Pok-dex-con-React/)**
+
 Pokédex con los **1025 Pokémon** (Kanto → Paldea) hecha con React, TypeScript y Vite. Todo en español, con búsqueda, filtros, detalle con estadísticas y cadenas de evolución, favoritos y tema claro/oscuro.
 
 Proyecto original de [Aldair-Desarrollador-de-Software](https://github.com/Aldair-Desarrollador-de-Software), rediseñado y reestructurado.
@@ -45,7 +47,7 @@ npm run dev
 2. En **Settings → Pages**, elige **Source: GitHub Actions**.
 3. Cada `push` a `main` ejecuta `.github/workflows/deploy.yml`: instala, comprueba tipos, corre las pruebas, compila y publica.
 
-La app usa rutas relativas (`base: "./"`), así que funciona en `https://usuario.github.io/repositorio/` sin configurar nada más.
+La app usa rutas relativas (`base: "./"`), así que funciona en `https://usuario.github.io/repositorio/` sin configurar nada más. Este repositorio se publica en <https://aldair-desarrollador-de-software.github.io/Pok-dex-con-React/>.
 
 ## Estructura
 
